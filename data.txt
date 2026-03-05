@@ -1,0 +1,91 @@
+Målfunktion: z = jx1 + bx2 + ax3
+
+Jordgubbar (x1)
+    6800 kg/ha
+    j = 0.544 mkr/ha
+    vatten_j = 0.038 m 
+Bekämpningsmedel:
+    svamp_j = 2 kg/ha
+    insekt_j = 1 kg/ha
+    kvalster_j = 2 kg/ha
+    tillväxt_j = 0 kg/ha
+Näring:
+    kväve_j = 800 kg/ha
+    fosfor_j = 300 kg/ha
+    kalcium_j = 50 kg/ha
+    magnesium_j = 10 kg/ha
+    kalium_j = 100 kg/ha
+    svavel_j = 30 kg/ha
+    ny jord_j = 600 kg/ha
+
+
+Bananer (x2)
+    100000 kg/ha
+    b = 2.5 mkr/ha
+    vatten_b = 2 m
+Bekämpningsmedel:
+    svamp_b = 5 kg/ha
+    insekt_b = 0.8 kg/ha
+    kvalster_b = 0 kg/ha
+    tillväxt_b = 2 kg/ha
+Näring:
+    kväve_b = 2000 kg/ha
+    fosfor_b = 500 kg/ha
+    kalcium_b = 300 kg/ha
+    magnesium_b = 20 kg/ha
+    kalium_b = 100 kg/ha
+    svavel_b = 10 kg/ha
+    ny jord_b = 50 kg/ha
+
+Äpplen (x3)
+    75000 kg/ha
+    a = 2.25 mkr/ha
+    vatten_a = 0.03 m
+Bekämpningsmedel:
+    svamp_a = 2.5 kg/ha
+    insekt_a = 0.5 kg/ha
+    kvalster_a = 1 kg/ha
+    tillväxt_a = 2 kg/ha
+Näring:
+    kväve_a = 1000 kg/ha
+    fosfor_a = 1000 kg/ha
+    kalcium_a = 100 kg/ha
+    magnesium_a = 10 kg/ha
+    kalium_a = 80 kg/ha
+    svavel_a = 20 kg/ha
+    ny jord_a = 10 kg/ha
+
+
+Begränsning:
+Area: 20 ha
+Vatten: 220000 m3
+Bekämpningsmedel:
+    Svampmedel = 60 kg under average
+    Insektsmedel = 20 kg (average ish)
+    Kvalstermedel = 20 kg (under average)
+    Tillväxtmedel = 37 kg (average)
+Näring:
+    Kväve = 30000 kg
+    Fosfor = 15000 kg
+    Kalcium = 5000 kg 
+    Magnesium = 300 kg
+    Kalium = 2000 kg 
+    Svavel = 600 kg
+    Ny jord = 10000 kg
+Köpare:
+    Jordgubbar:
+    10000 kg 
+    x1 >= 1.47 ha
+    Bananer:
+    200000 kg 
+    x2 >= 2 ha 
+    Äpplen:
+    250000 kg
+    x3 >= 3.33 ha
+Icke negativa:
+    x1 >= 0
+    x2 >= 0
+    x3 >= 0
+
+
+
